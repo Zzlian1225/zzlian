@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+*.xlsx
+*.xls
+*.mat
+*.tif
+*.tiff
+*.sqlite*
+node_modules/

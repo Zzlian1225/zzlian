@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 244" width="900" height="244" role="img" aria-labelledby="title desc">
+  <title id="title">前日同刻负荷基线的平均绝对误差</title>
+  <desc id="desc">全时段 3013.40，高峰段 4156.37，高出百分之 37.9。</desc>
+  <rect width="900" height="244" rx="12" fill="#F2F7FB"/>
+  <g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#153850">
+    <text x="28" y="39" font-weight="bold" font-size="21">前日同刻基线 · 平均绝对误差</text>
+    <text x="870" y="39" text-anchor="end" font-size="17" fill="#375e79">31 天滚动回测</text>
+    <g stroke="#d6e3ee"><path d="M204 65V188M332 65V188M460 65V188M588 65V188M716 65V188" /></g>
+    <g font-size="18"><text x="28" y="93">全部时点</text><text x="28" y="157">最高负荷 10%</text></g>
+    <g font-size="14" fill="#486479"><text x="28" y="115">2,976 个时点</text><text x="28" y="179">298 个时点</text></g>
+    <rect x="204" y="77" width="385.715" height="35" rx="3" fill="#8bb9dd"/>
+    <rect x="204" y="141" width="531.975" height="35" rx="3" fill="#1B628E"/>
+    <g font-weight="bold" font-size="20"><text x="603" y="101">3,013.40</text><text x="750" y="165">4,156.37</text></g>
+    <g font-size="15" text-anchor="middle" fill="#486479">
+      <text x="204" y="214">0</text><text x="332" y="214">1,000</text><text x="460" y="214">2,000</text>
+      <text x="588" y="214">3,000</text><text x="716" y="214">4,000</text>
+    </g>
+  </g>
+</svg>
