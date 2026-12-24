@@ -1,42 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="200" viewBox="0 0 1120 200" role="img" aria-labelledby="name desc">
-  <title id="name">zzlian</title>
-  <desc id="desc">AI 应用开发、全栈工程与产品设计。半径均为 r 的两个圆，圆心距 d 递增时，两交点合为一个切点，再消失。构造关系仍然保留。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="banner">
+  <title id="banner">Hi, I'm zzlian 👋 · AI Application Developer · Product Builder</title>
   <defs>
-    <linearGradient id="paper" x1="0" y1="0" x2="1" y2=".15">
-      <stop stop-color="#10273f"/><stop offset="1" stop-color="#12354d"/>
-    </linearGradient>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <path d="M0 22V0H22" stroke="#b8e7ff" stroke-opacity=".12" fill="none"/>
-    </pattern>
-    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".3" stop-color="white"/></linearGradient>
-    <mask id="mask"><rect width="722" height="200" x="398" fill="url(#fade)"/></mask>
+    <linearGradient id="paper"><stop stop-color="#ffffff"/><stop offset=".52" stop-color="#f8fbff"/><stop offset="1" stop-color="#e6f1ff"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c9defb" stroke-width="1.4"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".78" stop-color="white"/></linearGradient>
+    <mask id="right"><rect x="610" width="590" height="244" fill="url(#fade)"/></mask>
   </defs>
-  <rect width="1120" height="200" rx="15" fill="url(#paper)"/>
-  <rect width="1120" height="200" rx="15" fill="url(#grid)" mask="url(#mask)"/>
-  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif">
-    <path d="M38 39H69" stroke-width="4" stroke="#6fe1d1" />
-    <text x="84" y="45" fill="#a8d6e8" font-size="16" letter-spacing="3.2" font-weight="bold">ENGINEERING PORTFOLIO</text>
-    <text x="36" y="115" fill="#fff" font-weight="bold" font-size="68" letter-spacing="-1.5">zzlian</text>
-    <text x="38" y="162" font-size="23" fill="#dbecf8">AI 应用开发　·　全栈工程　·　产品设计</text>
+  <rect x="1" y="1" width="1198" height="242" rx="21" fill="url(#paper)" stroke="#cee0f8" stroke-width="2"/>
+  <rect x="610" y="2" width="588" height="240" rx="21" mask="url(#right)" fill="url(#grid)"/>
+  <g font-family="Inter, 'Segoe UI', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#102b51">
+    <text x="52" y="125" font-size="79" font-weight="700" letter-spacing="-3.5">Hi, I'm <tspan fill="#135bda">zzlian</tspan><tspan dx="17" font-size="58" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif">👋</tspan></text>
+    <text x="56" y="182" font-size="31" font-weight="500" fill="#284d7a">AI Application Developer <tspan fill="#2573df">·</tspan> Product Builder</text>
   </g>
-  <g stroke-width="2.5" fill-opacity=".12">
-    <g stroke="#77b8ff" fill="#73aaff">
-      <circle cx="554" cy="87" r="45"/><circle cx="735" cy="87" r="45"/><circle cx="919" cy="87" r="45"/>
-    </g>
-    <g stroke="#64dccc" fill="#56ddbf">
-      <circle cx="608" cy="87" r="45"/><circle cx="825" cy="87" r="45"/><circle cx="1041" cy="87" r="45"/>
-    </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M750 201H1154m-7-5 7 5-7 5M828 222V25m-5 7 5-7 5 7" stroke="#8ba8d2" stroke-width="2"/>
+    <path d="M953 201V169M1078 201V73H828" stroke="#86a9dc" stroke-width="1.8" stroke-dasharray="4 6"/>
+    <path d="M758 190.9648Q936.75 242.216 1115.5 31.72" stroke="#1159cd" stroke-width="5"/>
+    <path d="M860.5 216.36 1145.5 70.44" stroke="#579afc" stroke-width="3" stroke-dasharray="9 8"/>
+    <path d="M899.25 210.28 1120.5 40.36" stroke="#163d81" stroke-width="3.5"/>
+    <g stroke="#fff" stroke-width="3" fill="#1458ce"><circle cx="953" cy="169" r="8.5"/><circle cx="1078" cy="73" r="8.5"/></g>
   </g>
-  <path d="M554 87h54M735 87h90M919 87h122M581 51v72" stroke="#bad1db" stroke-width="1.5" stroke-dasharray="4 4"/>
-  <g fill="#dbeef7">
-    <circle cx="554" cy="87" r="3"/><circle cx="608" cy="87" r="3"/>
-    <circle cx="735" cy="87" r="3"/><circle cx="825" cy="87" r="3"/>
-    <circle cx="919" cy="87" r="3"/><circle cx="1041" cy="87" r="3"/>
-  </g>
-  <g fill="#ffc47b" stroke="#103149" stroke-width="2">
-    <circle cx="581" cy="51" r="6"/><circle cx="581" cy="123" r="6"/><circle cx="780" cy="87" r="6"/>
-  </g>
-  <g fill="#edf7ff" font-size="20" font-family="Georgia, serif" font-style="italic" text-anchor="middle">
-    <text x="581" y="164">0 &lt; d &lt; 2r</text><text x="780" y="164">d = 2r</text><text x="980" y="164">d &gt; 2r</text>
+  <g font-family="Georgia, serif" font-style="italic" font-size="25" fill="#204780">
+    <text x="853" y="59">y = x²</text><text x="926" y="154">A</text><text x="1050" y="59">B</text>
   </g>
 </svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="banner">
+  <title id="banner">slanbook · 多模态学习资料处理与知识编排工作台</title>
+  <defs>
+    <linearGradient id="paper"><stop stop-color="#ffffff"/><stop offset=".52" stop-color="#f8fbff"/><stop offset="1" stop-color="#e6f1ff"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c9defb" stroke-width="1.4"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".78" stop-color="white"/></linearGradient>
+    <mask id="right"><rect x="610" width="590" height="244" fill="url(#fade)"/></mask>
+  </defs>
+  <rect x="1" y="1" width="1198" height="242" rx="21" fill="url(#paper)" stroke="#cee0f8" stroke-width="2"/>
+  <rect x="610" y="2" width="588" height="240" rx="21" mask="url(#right)" fill="url(#grid)"/>
+  <g font-family="Inter, 'Segoe UI', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#102b51">
+    <svg x="50" y="38" width="368" height="92" xmlns="http://www.w3.org/2000/svg" viewBox="50 238 1726 425" role="img" aria-label="slanbook"><title>slanbook</title><g fill="#08675e">
+ <path d="M450 252C369 267 274 288 221 304C150 324 118 364 109 411C99 470 173 473 266 487C183 465 165 449 178 424C199 391 306 365 386 353C401 315 425 277 450 252Z"/>
+ <path d="M211 413C261 393 335 378 420 379Q438 339 464 314L488 318Q450 360 432 396C337 390 258 400 211 413Z"/>
+ <path d="M266 421L285 491C385 468 374 451 266 421Z"/>
+</g>
+<g fill="#31a48e">
+ <path d="M266 421C350 438 427 453 405 527C391 572 354 593 314 602L104 649Q122 594 162 544C301 511 455 478 266 421Z"/>
+ <path d="M61 590Q80 563 119 517C204 510 262 505 304 492C235 517 183 522 124 534Q93 565 76 592Z"/>
+ <path d="M73 624Q98 581 126 551L145 548Q115 587 96 625Z"/>
+ <path d="M350 369L397 361Q414 319 447 281L474 283Q433 325 414 363Z"/>
+</g><g fill="#111c29" fill-rule="evenodd" transform="translate(54,0)">
+ <path d="M621 423L604 456C586 448 573 443 558 443C546 443 539 447 539 454C539 464 550 464 574 469C607 476 625 490 625 514C625 546 599 569 554 569C525 569 500 561 479 545L499 510C516 523 538 530 555 530C569 530 577 526 577 518C577 510 568 507 545 503C508 496 490 483 490 456C490 426 516 405 558 405C584 405 604 412 621 423Z"/>
+ <path d="M638 347H686V564H638Z"/>
+ <path d="M710 422C733 408 753 402 777 402C825 402 851 425 851 467V564H804V547Q787 569 757 569C721 569 698 549 698 517C698 477 733 455 803 469Q803 441 770 441Q748 442 728 455ZM803 497C775 488 746 492 746 514C746 527 756 533 770 533C789 533 803 519 803 503Z"/>
+ <path d="M869 410H917V429Q935 407 962 407C996 407 1018 431 1018 466V564H970V479C970 459 961 449 945 449C929 449 917 462 917 480V564H869Z"/>
+ <path d="M1035 347H1083V427Q1100 407 1129 407C1170 407 1201 442 1201 488C1201 534 1170 568 1129 568Q1101 568 1083 548V564H1035ZM1082 488C1082 510 1097 526 1118 526C1138 526 1153 510 1153 488C1153 465 1138 449 1118 449C1097 449 1082 465 1082 488Z"/>
+ <path d="M1207 487C1207 441 1243 407 1290 407C1337 407 1372 441 1372 487C1372 533 1337 568 1290 568C1243 568 1207 533 1207 487ZM1253 487C1253 510 1269 526 1290 526C1310 526 1326 510 1326 487C1326 465 1310 449 1290 449C1269 449 1253 465 1253 487Z"/>
+ <path d="M1377 487C1377 441 1413 407 1460 407C1507 407 1542 441 1542 487C1542 533 1507 568 1460 568C1413 568 1377 533 1377 487ZM1423 487C1423 510 1439 526 1460 526C1480 526 1496 510 1496 487C1496 465 1480 449 1460 449C1439 449 1423 465 1423 487Z"/>
+ <path d="M1551 347H1598V469L1651 410H1708L1648 482L1710 564H1646L1609 514L1598 521V564H1551Z"/>
+</g></svg>
+
+    <text x="55" y="180" font-size="30" fill="#284d7a">多模态学习资料处理与知识编排工作台</text>
+  </g>
+  <g stroke="#98bbee" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M881 122H949Q963 122 963 108V74Q963 60 977 60H1023M936 122H1023M949 122Q963 122 963 136V170Q963 184 977 184H1023"/>
+    <rect x="730" y="41" width="151" height="162" rx="12" stroke="#3779dc" fill="white"/>
+    <path d="M750 65H825M750 81H860M750 167H851M750 182H809" stroke="#b2c9e9" stroke-width="5" stroke-linecap="round"/>
+    <rect x="745" y="95" width="121" height="58" rx="5" stroke="#1862d0" stroke-width="2" stroke-dasharray="5 4" fill="#eff6ff"/>
+    <g fill="#fff"><rect x="1023" y="36" width="126" height="48" rx="9"/><rect x="1023" y="98" width="126" height="48" rx="9"/><rect x="1023" y="160" width="126" height="48" rx="9"/></g>
+    <path d="M1038 59H1133M1038 115H1133M1038 130H1093M1038 177H1133M1038 192H1093" stroke="#367ee4" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1105 192H1133" stroke="#10a69e" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="963" cy="122" r="7" stroke="white" fill="#1458ce"/>
+  </g>
+  <text x="805" y="133" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="30" fill="#1458ce">f (x)</text>
+</svg>

@@ -1,43 +1,61 @@
-![zzlian · AI 应用开发、全栈工程与产品设计](./docs/cover.svg)
+![Hi, I'm zzlian 👋 · AI Application Developer · Product Builder](./docs/cover.svg)
 
-**华北电力大学 · 信息与计算科学**　｜　[English](./docs/README.en.md)　·　[zzlian1225@gmail.com](mailto:zzlian1225@gmail.com)　·　[参与共建](#参与共建)
+**华北电力大学 · 信息与计算科学**　　[English](./docs/README.en.md)
 
-我开发数理千知和 slanbook 的初衷，是为同学们的日常学习提供支持，促进课程资料与学习经验的共享。
+我关注数学、人工智能与软件工程在教育中的应用。围绕课程资源共享与个人知识整理，我设计并开发了 **数理千知** 和 **slanbook**，负责从需求调研、交互设计到全栈开发与独立部署的全过程。
 
-我希望把同学们自愿分享的笔记、解题思路和讨论成果按课程整理，留给下一届同学参考。后续的学习者也能在此基础上补充解法、修正疏漏，共同完善课程资源。
+开发这两款产品的初衷，是让同学们更方便地查阅资料、交流解法，也让每一届同学整理的笔记和习题都能留给下一届继续使用和完善。
 
-## 学习资源与知识共享
+[Email](mailto:zzlian1225@gmail.com)　·　[GitHub](https://github.com/Zzlian1225)　·　[数理千知](https://shuliqianzhi.cn/)　·　[slanbook](https://slanbook.shuliqianzhi.cn/)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<p><strong><a href="https://github.com/Zzlian1225/shuli-qianzhi">数理千知</a> · 数学学习与协作</strong></p>
-<a href="./shuliqianzhi/engineering.md"><img src="./docs/construction.png" alt="数理千知平面几何编辑器，两圆交点确定菱形" width="430"></a>
-<p><strong>产品设计与全栈开发</strong>　面向大学数学课程，提供资料检索、阅读批注、数学绘图和协作讨论。同学们可以围绕讲义中的具体内容交流，保留推导过程与不同解法。</p>
-<a href="https://shuliqianzhi.cn/workspace.html?create=1&amp;tool=geometry">免登录试画</a> · <a href="./shuliqianzhi/engineering.md">工程设计</a> · <a href="https://github.com/Zzlian1225/shuli-qianzhi">完整源码</a>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="./slanbook/">slanbook</a> · 阅读与知识编排</strong></p>
-<a href="./slanbook/"><img src="./slanbook/reader.png" alt="slanbook 离线版示例，闭环系统题目、解析与批注" width="430"></a>
-<p><strong>项目发起与产品架构</strong>　面向个人学习与教学备课，支持从课件中提取图文、编辑公式和整理习题。师生可以将同一份素材编排成专题讲义、自测卷和复习笔记。</p>
-<a href="https://slanbook.shuliqianzhi.cn/">打开工作台</a> · <a href="./slanbook/">图文示例</a> · <a href="./slanbook/README.md#运行实验">运行设计实验</a>
-</td>
-</tr>
-</table>
+## Featured Products · 代表作品
 
-## 从数据到算法
+### 01　数理千知 / Shuli Qianzhi
 
-**[电力负荷预测](./load/) · 先固定预测时距，再比较模型。** 在毕业设计的 31 天滚动回测中，同样提前 24 小时，岭回归修正让峰段平均绝对误差从 4,156.37 增至 5,904.39。我把全时段与峰段分开评价，并用测试检查预测起点之后的数据会不会影响特征。[对照结果](./load/README.md#回测结果) · [时间边界测试](./load/test_backtest.py#L10-L23)
+**面向高校学生的数学学习与知识协作平台**
 
-**[多光谱遥感](./remote-sensing/) · 先识别缺测，再估计叶片状态。** 我带领四人团队研究烟草氮含量估测。对白纱遮挡的叶片补零会压低均值。公开的 16 波段工具同时给出平均光谱和有效覆盖率，让使用者知道一次测量覆盖了多少冠层。[四格反例](./remote-sensing/) · [质量控制代码](./remote-sensing/quality.py)
+同学们可以按课程查找讲义和习题，在原文旁提问、补充解法，用可编辑的数学图形演示推导过程。讨论记录与讲义段落关联，方便后来阅读的同学追溯解题思路。
 
-## 从软件工程到 AI 应用
+`JavaScript`　`Node.js`　`Excalidraw`　`PDF.js`　`Docker`
 
-| 容易出错的场景 | 我选择保留的信息 | 如何验证 |
+**[在线体验 ↗](https://shuliqianzhi.cn/)　[项目源码](https://github.com/Zzlian1225/shuli-qianzhi)　[系统架构](https://github.com/Zzlian1225/shuli-qianzhi/blob/main/docs/architecture.md)　[工程设计](./shuliqianzhi/engineering.md)**
+
+[![数理千知开源版阅读器，查看割线与切线的推导，在原文旁展开讨论](./docs/reading.png)](./shuliqianzhi/engineering.md)
+
+[讲义修订后如何定位历史批注](./shuliqianzhi/engineering.md#批注定位)　·　[几何图形的依赖关系](./shuliqianzhi/engineering.md#几何构造)　·　[多人画板的版本冲突](./shuliqianzhi/engineering.md#并发保存)
+
+### 02　slanbook
+
+**多模态学习资料处理与知识编排工作台**
+
+从 PDF、课件和图片中摘录题目，校对公式、编辑图形，并按知识点关联题目。同一道题可以收入多个专题，更新一次解析，就能在各专题中使用新版内容。导出时可选择自测卷、解析讲义或个人复习笔记。
+
+`React`　`Python`　`OCR`　`LaTeX`　`Excalidraw`
+
+**[在线体验 ↗](https://slanbook.shuliqianzhi.cn/)　[项目介绍](./slanbook/)　[使用指南](./slanbook/README.md#使用指南)　[参与共建](./slanbook/README.md#参与共建)**
+
+[![slanbook 离线版实录，从 PDF 框选例题，人工校对公式，补充解析并生成自测卷与解析版](./slanbook/workflow.gif)](./slanbook/README.md#使用指南)
+
+[一道题如何在多个专题复用](./slanbook/README.md#题目复用)　·　[大文件上传与跨设备同步](./slanbook/README.md#跨设备同步)　·　[AI 标签审核实验](./slanbook/README.md#标签建议如何进入题库)
+
+## Research · 科研与算法
+
+| 项目 | 研究问题 | 技术与进展 |
 | --- | --- | --- |
-| 一句话原来出现两次，修订后只剩一次 | 保存旧选区和上下文。无法确定原文时交给人复核。 | [批注迁移实验](./shuliqianzhi/) · [43,524 组检查](./shuliqianzhi/test/anchors.test.mjs) |
-| 画板保存途中又画了一笔 | 区分提交时的内容和当前草稿，旧回执只能确认已经发出的那一版。 | [版本校验](./shuliqianzhi/engineering.md#并发保存) · [并发测试](https://github.com/Zzlian1225/shuli-qianzhi/blob/752144a1ac9926ed70d17904fab2fbdd05b73b0c/backend/test/workbench-projects.test.js#L286-L307) |
-| 标签建议返回前，老师已经修订题目 | 把建议绑定到请求时的题目和版本，采纳前检查引用与版本。 | [AI 标签审核（模拟）](./slanbook/README.md#标签建议如何进入题库) · [9 项测试](./slanbook/model.test.mjs) |
+| [短期电力负荷预测](./load/) | 整体误差下降时，如何判断高峰时段的预测是否改善？ | 已完成滚动回测与峰值分析，计划验证 DWT 分解与 Attention、CNN-GRU 双分支模型 |
+| [无人机多光谱遥感估测](./remote-sensing/) | 如何识别遮挡造成的缺测，评估用于烟草氮含量估测的光谱质量？ | 16 波段数据质量控制、CNN 分类原型 |
+
+<details>
+<summary><strong>工程与研究方法</strong>　查看四个项目的设计取舍与验证依据</summary>
+
+| 项目 | 关键决策 | 验证依据 |
+| --- | --- | --- |
+| [数理千知](./shuliqianzhi/engineering.md) | 分离几何构造与坐标，按版本处理协作写入，按原文指纹恢复批注 | [几何重算](./shuliqianzhi/engineering.md#几何构造) · [并发测试](./shuliqianzhi/engineering.md#并发保存) · [迁移实验](./shuliqianzhi/) |
+| [slanbook](./slanbook/) | 分离题目、专题引用与版式，采纳 AI 建议前复核题目版本 | [输出样例](./slanbook/solutions.pdf) · [建议审核模拟测试](./slanbook/model.test.mjs) |
+| [电力负荷预测](./load/) | 限定预测时能看到的数据，在同一提前量下分析负面结果 | [特征时间边界](./load/test_backtest.py) · [峰段回测](./load/README.md#回测结果) |
+| [多光谱遥感](./remote-sensing/) | 区分真实零值和缺测，同时报告平均光谱和有效覆盖率 | [遮挡反例](./remote-sensing/coverage.svg) · [质量控制测试](./remote-sensing/test_quality.py) |
+
+</details>
 
 <details>
 <summary><strong>本地验证</strong>　运行 33 项测试和两个示例</summary>
@@ -59,8 +77,10 @@ python -m unittest discover -s remote-sensing
 
 </details>
 
-## 参与共建
+## Let's Build Together · 一起共建
 
-欢迎同学和老师分享原创讲义、补充解题方法、反馈使用体验，也欢迎开发者参与工具改进。公开提交的材料请注明来源，确认有权分享，并隐去个人信息。
+欢迎对 AI 应用、教育科技、知识管理和开源软件感兴趣的朋友交流合作。同学和老师可以分享原创讲义、补充解法，开发者可以参与改进阅读批注、公式识别与题册排版。
 
-[数理千知贡献指南](https://github.com/Zzlian1225/shuli-qianzhi/blob/main/CONTRIBUTING.md)　·　[slanbook 共建邀请](./slanbook/README.md#参与共建)　·　[提交问题](https://github.com/Zzlian1225/zzlian/issues/new)　·　[邮件联系](mailto:zzlian1225@gmail.com)
+[数理千知贡献指南](https://github.com/Zzlian1225/shuli-qianzhi/blob/main/CONTRIBUTING.md)　·　[slanbook 共建邀请](./slanbook/README.md#参与共建)　·　[提交建议](https://github.com/Zzlian1225/zzlian/issues/new)
+
+📮 [**zzlian1225@gmail.com**](mailto:zzlian1225@gmail.com)

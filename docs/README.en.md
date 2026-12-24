@@ -1,54 +1,52 @@
-# zzlian
+![Hi, I'm zzlian 👋 · AI Application Developer · Product Builder](./cover.svg)
 
-**AI applications · Full-stack engineering · Product design**  
-Information and Computing Science, North China Electric Power University  
-[中文作品集](../README.md) · [zzlian1225@gmail.com](mailto:zzlian1225@gmail.com)
+**Information and Computing Science · North China Electric Power University**　　[中文](../README.md)
 
-I started Shuli Qianzhi and slanbook to help fellow students find course materials and share what they learn.
+I build study tools so my classmates can find course materials and pass their notes, solutions and discussions on to the next cohort.
 
-A set of notes, a worked solution or a discussion can still be useful long after a course ends. My goal is to make those contributions easy for the next group of students to find, correct and build on.
+My work brings mathematics, AI and software engineering into everyday study. I take products from conversations with students through interface design, full-stack development and deployment. Shuli Qianzhi supports a shared course library. With slanbook, students and teachers can turn their own materials into study guides and problem sets.
 
-## Learning and knowledge sharing
+[Email](mailto:zzlian1225@gmail.com)　·　[GitHub](https://github.com/Zzlian1225)　·　[Shuli Qianzhi](https://shuliqianzhi.cn/)　·　[slanbook](https://slanbook.shuliqianzhi.cn/)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<p><strong><a href="https://github.com/Zzlian1225/shuli-qianzhi/blob/main/docs/README.en.md">Shuli Qianzhi</a></strong></p>
-<a href="../shuliqianzhi/engineering.md"><img src="./construction.png" alt="Two circles and a dependent rhombus" width="430"></a>
-<p><strong>Product design and full-stack development.</strong> Students can find course materials, annotate a passage, draw mathematical constructions together and compare solutions alongside the original text.</p>
-<a href="https://shuliqianzhi.cn/workspace.html?create=1&amp;tool=geometry">Try geometry</a> · <a href="https://github.com/Zzlian1225/shuli-qianzhi/blob/752144a1ac9926ed70d17904fab2fbdd05b73b0c/src/workbench/geometry.mjs#L121-L139">Inspect the algorithm</a>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="../slanbook/">slanbook</a></strong></p>
-<a href="../slanbook/"><img src="../slanbook/reader.png" alt="A control systems exercise with notes in the local v0.10 reader" width="430"></a>
-<p><strong>Project lead and product architect.</strong> Students and instructors can extract text and figures from course materials, edit equations and reuse the same exercises in handouts, practice sets and personal study notes.</p>
-<a href="https://slanbook.shuliqianzhi.cn/">Open slanbook</a> · <a href="../slanbook/demo.mjs">Run the example</a>
-</td>
-</tr>
-</table>
+## Featured Products
 
-## Three engineering decisions
+### 01　Shuli Qianzhi / 数理千知
 
-- **Detect stale writes.** When five editors submit the same base revision, the [integration test](https://github.com/Zzlian1225/shuli-qianzhi/blob/752144a1ac9926ed70d17904fab2fbdd05b73b0c/backend/test/workbench-projects.test.js#L286-L307) expects one success and four conflicts. Whole-board revision checks prevent silent overwrites. Editors may still need to reconcile independent changes.
-- **Leave ambiguous annotations for review.** A surviving quote may belong to a different passage. The [standalone text experiment](../shuliqianzhi/anchors.mjs) checks both versions. Its [tests](../shuliqianzhi/test/anchors.test.mjs) enumerate 43,524 text and selection combinations to verify that every accepted range reproduces the exact quote. This check cannot establish semantic equivalence.
-- **Separate a suggestion from an edit.** My [offline adapter example](../slanbook/model.mjs) uses a fixed response. It passes only the question stem to the adapter, checks the cited text, and requires explicit approval against the same revision. A valid quote can still support an irrelevant tag. [Review tests](../slanbook/model.test.mjs)
+**A collaborative mathematics platform for university students**
+
+Find lecture notes and exercises by topic, discuss a passage in context and share an editable diagram. Students who return to the same passage can follow earlier reasoning and contribute a different solution.
+
+`JavaScript` `Node.js` `Excalidraw` `PDF.js` `Docker`
+
+**[Open the platform ↗](https://shuliqianzhi.cn/)　[Source](https://github.com/Zzlian1225/shuli-qianzhi)　[English guide](https://github.com/Zzlian1225/shuli-qianzhi/blob/main/docs/README.en.md)　[Architecture](https://github.com/Zzlian1225/shuli-qianzhi/blob/main/docs/architecture.md)**
+
+[![The open-source reader with a discussion tied to a calculus lesson](./reading.png)](../shuliqianzhi/engineering.md)
+
+[Relocating annotations after a revision](../shuliqianzhi/engineering.md#批注定位) · [Geometric dependencies](../shuliqianzhi/engineering.md#几何构造) · [Concurrent saves](../shuliqianzhi/engineering.md#并发保存)
+
+### 02　slanbook
+
+**A workspace for turning PDFs, slides and images into study materials**
+
+Select an exercise, correct its formulas, edit diagrams and link related problems. Several collections can reference the same exercise. A single edit updates the solution for all of them, while exported worksheets keep the version students received.
+
+`React` `Python` `OCR` `LaTeX` `Excalidraw`
+
+**[Open slanbook ↗](https://slanbook.shuliqianzhi.cn/)　[Product guide](../slanbook/)　[Sample worksheet](../slanbook/questions.pdf)　[Get involved](../slanbook/README.md#参与共建)**
+
+[![Recorded in the offline app, from selecting a PDF excerpt to typesetting a worksheet and an answer key](../slanbook/workflow.gif)](../slanbook/README.md#使用指南)
+
+[Shared question IDs](../slanbook/README.md#题目复用) · [File uploads and cross-device sync](../slanbook/README.md#跨设备同步) · [Reviewing simulated AI suggestions](../slanbook/README.md#标签建议如何进入题库)
 
 ## Research
 
-**Short-term electricity demand forecasting.** In a 31-day rolling evaluation, adding a ridge residual correction increased peak MAE from 4,156.37 to 5,904.39 at the same 24-hour horizon. I report this negative result to show what a replacement must improve. The raw data is private. [Results and experimental design](../load/) · [Feature availability tests](../load/test_backtest.py)
+| Project | Research question | Methods and status |
+| --- | --- | --- |
+| [Short-term load forecasting](../load/) | Can a lower average error hide worse forecasts at peak demand? | Rolling baselines and peak analysis completed. DWT, attention and CNN-GRU are planned. |
+| [Multispectral remote sensing](../remote-sensing/) | How does occlusion bias leaf spectra used to estimate nitrogen content? | Quality control for 16 bands and a prototype CNN classifier |
 
-**Multispectral crop imaging.** I led a four-person undergraduate research team and worked on camera integration, spectral processing and CNN input adaptation. The [standalone quality-control tool](../remote-sensing/quality.py) reports the mean spectrum alongside valid canopy coverage. The [four-pixel test](../remote-sensing/test_quality.py) distinguishes occluded leaves, background and measured zeros.
+## Let's Build Together
 
-## Reproduce the examples
+I welcome original teaching examples, alternative solutions, bug reports and contributions to the open-source tools. Please use material you have permission to share and remove personal information.
 
-Run these commands at the repository root with Node.js 22+ and Python 3.10+. The tests use synthetic data and need no model credentials.
-
-```sh
-node --test
-node slanbook/demo.mjs
-python -m pip install -r requirements.txt
-python -m unittest discover -s load
-python -m unittest discover -s remote-sensing
-```
-
-Contributions are welcome, from original teaching materials and alternative solutions to feedback and code improvements. [Open an issue](https://github.com/Zzlian1225/zzlian/issues/new) or [get in touch](mailto:zzlian1225@gmail.com).
+[Contribute to Shuli Qianzhi](https://github.com/Zzlian1225/shuli-qianzhi/blob/main/CONTRIBUTING.md) · [Discuss slanbook](https://github.com/Zzlian1225/zzlian/issues) · [**zzlian1225@gmail.com**](mailto:zzlian1225@gmail.com)
