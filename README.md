@@ -1,25 +1,25 @@
-[![连志正 Zhizheng Lian · AI 应用开发、全栈工程与产品设计。两个等半径的圆从相交到相切再到相离](./docs/cover.svg)](./shuliqianzhi/engineering.md)
+![zzlian · AI 应用开发、全栈工程与产品设计](./docs/cover.svg)
 
 **华北电力大学 · 信息与计算科学**　｜　[English](./docs/README.en.md)　·　[zzlian1225@gmail.com](mailto:zzlian1225@gmail.com)　·　[参与共建](#参与共建)
 
-从数学建模到开发学习工具，我习惯先分清哪些量可以独立变化，哪些量能从已有条件推出来。
+我开发数理千知和 slanbook 的初衷，是为同学们的日常学习提供支持，促进课程资料与学习经验的共享。
 
-**两个圆分开后，交点消失了。把圆拖回来，学生刚才画的图还能恢复吗？** 可以。我在数理千知里保存「这两个圆的交点」这条构造规则，坐标随参数重算。在 slanbook 里，我也把题目和排版分开，题目只存一份，讲义和自测卷各自选择要展示的内容。
+我希望把同学们自愿分享的笔记、解题思路和讨论成果按课程整理，留给下一届同学参考。后续的学习者也能在此基础上补充解法、修正疏漏，共同完善课程资源。
 
-## 两款学习工具
+## 学习资源与知识共享
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/Zzlian1225/shuli-qianzhi">数理千知</a> · 数学学习与协作</strong></p>
 <a href="./shuliqianzhi/engineering.md"><img src="./docs/construction.png" alt="数理千知平面几何编辑器，两圆交点确定菱形" width="430"></a>
-<p><strong>产品设计与全栈开发</strong>　把讲义、可编辑图形和同学的讨论连起来。五名编辑者从同一版提交时，如何保护每个人的草稿？</p>
+<p><strong>产品设计与全栈开发</strong>　面向大学数学课程，提供资料检索、阅读批注、数学绘图和协作讨论。同学们可以围绕讲义中的具体内容交流，保留推导过程与不同解法。</p>
 <a href="https://shuliqianzhi.cn/workspace.html?create=1&amp;tool=geometry">免登录试画</a> · <a href="./shuliqianzhi/engineering.md">工程设计</a> · <a href="https://github.com/Zzlian1225/shuli-qianzhi">完整源码</a>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="./slanbook/">slanbook</a> · 阅读与知识编排</strong></p>
 <a href="./slanbook/"><img src="./slanbook/reader.png" alt="slanbook 离线版示例，闭环系统题目、解析与批注" width="430"></a>
-<p><strong>项目发起与产品架构</strong>　从 PDF 摘题，组织公式、图形与笔记。两本题册共用一道题，怎样让新解法同步更新，又让自测卷隐藏答案？</p>
+<p><strong>项目发起与产品架构</strong>　面向个人学习与教学备课，支持从课件中提取图文、编辑公式和整理习题。师生可以将同一份素材编排成专题讲义、自测卷和复习笔记。</p>
 <a href="https://slanbook.shuliqianzhi.cn/">打开工作台</a> · <a href="./slanbook/">图文示例</a> · <a href="./slanbook/README.md#运行实验">运行设计实验</a>
 </td>
 </tr>
@@ -61,6 +61,6 @@ python -m unittest discover -s remote-sensing
 
 ## 参与共建
 
-欢迎带来一页难排版的讲义、一种几何构造，或一个让模型失效的反例。公开讨论请用自制或获授权的样例，并隐去个人信息。
+欢迎同学和老师分享原创讲义、补充解题方法、反馈使用体验，也欢迎开发者参与工具改进。公开提交的材料请注明来源，确认有权分享，并隐去个人信息。
 
 [数理千知贡献指南](https://github.com/Zzlian1225/shuli-qianzhi/blob/main/CONTRIBUTING.md)　·　[slanbook 共建邀请](./slanbook/README.md#参与共建)　·　[提交问题](https://github.com/Zzlian1225/zzlian/issues/new)　·　[邮件联系](mailto:zzlian1225@gmail.com)

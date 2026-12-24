@@ -1,25 +1,27 @@
-# Zhizheng Lian
+# zzlian
 
 **AI applications · Full-stack engineering · Product design**  
 Information and Computing Science, North China Electric Power University  
 [中文作品集](../README.md) · [zzlian1225@gmail.com](mailto:zzlian1225@gmail.com)
 
-I build tools for people learning and teaching mathematics. My research background shapes how I design them. When an intersection disappears, a signal goes missing, or a suggestion arrives late, what information should the software keep?
+I started Shuli Qianzhi and slanbook to help fellow students find course materials and share what they learn.
 
-## Products
+A set of notes, a worked solution or a discussion can still be useful long after a course ends. My goal is to make those contributions easy for the next group of students to find, correct and build on.
+
+## Learning and knowledge sharing
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/Zzlian1225/shuli-qianzhi/blob/main/docs/README.en.md">Shuli Qianzhi</a></strong></p>
 <a href="../shuliqianzhi/engineering.md"><img src="./construction.png" alt="Two circles and a dependent rhombus" width="430"></a>
-<p><strong>Product design and full-stack development.</strong> A shared workspace for studying mathematics. Moving two circles apart hides their intersections. Bringing them back restores the construction because the editor stores dependencies separately from coordinates.</p>
+<p><strong>Product design and full-stack development.</strong> Students can find course materials, annotate a passage, draw mathematical constructions together and compare solutions alongside the original text.</p>
 <a href="https://shuliqianzhi.cn/workspace.html?create=1&amp;tool=geometry">Try geometry</a> · <a href="https://github.com/Zzlian1225/shuli-qianzhi/blob/752144a1ac9926ed70d17904fab2fbdd05b73b0c/src/workbench/geometry.mjs#L121-L139">Inspect the algorithm</a>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="../slanbook/">slanbook</a></strong></p>
 <a href="../slanbook/"><img src="../slanbook/reader.png" alt="A control systems exercise with notes in the local v0.10 reader" width="430"></a>
-<p><strong>Project lead and product architect.</strong> A workspace for turning course materials into exercises. Topics reference a common question by ID. A correction reaches every live topic, while a printed handout preserves the earlier text.</p>
+<p><strong>Project lead and product architect.</strong> Students and instructors can extract text and figures from course materials, edit equations and reuse the same exercises in handouts, practice sets and personal study notes.</p>
 <a href="https://slanbook.shuliqianzhi.cn/">Open slanbook</a> · <a href="../slanbook/demo.mjs">Run the example</a>
 </td>
 </tr>
@@ -49,4 +51,4 @@ python -m unittest discover -s load
 python -m unittest discover -s remote-sensing
 ```
 
-I welcome reproducible counterexamples and ideas from students, teachers and developers. [Open an issue](https://github.com/Zzlian1225/zzlian/issues/new) or [get in touch](mailto:zzlian1225@gmail.com).
+Contributions are welcome, from original teaching materials and alternative solutions to feedback and code improvements. [Open an issue](https://github.com/Zzlian1225/zzlian/issues/new) or [get in touch](mailto:zzlian1225@gmail.com).
