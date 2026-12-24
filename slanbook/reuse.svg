@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="320" viewBox="0 0 1040 320" role="img" aria-labelledby="title desc">
+  <title id="title">一道题的三种用法</title>
+  <desc id="desc">一条题目记录分为题干、解析和笔记。自测只用题干，讲义再加解析，复习时三项都保留。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#718496"/></marker>
+    <g id="question"><rect width="112" height="42" rx="9" fill="#dce9ff"/><text x="56" y="29" fill="#214988" text-anchor="middle">题干</text></g>
+    <g id="solution"><rect width="112" height="42" rx="9" fill="#d2f0e6"/><text x="56" y="29" fill="#125d52" text-anchor="middle">解析</text></g>
+    <g id="note"><rect width="112" height="42" rx="9" fill="#fbe6cf"/><text x="56" y="29" fill="#824318" text-anchor="middle">笔记</text></g>
+  </defs>
+  <rect width="1040" height="320" fill="#f5f7fa" rx="18"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#1a3348">
+    <rect x="30" y="25" width="278" height="270" rx="15" fill="#fff" stroke="#d5dee9"/>
+    <text x="57" y="68" font-weight="700" font-size="25">极限例题</text>
+    <text x="279" y="66" text-anchor="end" font-size="16" fill="#546d85">No. 01</text>
+    <path d="M57 87H281" stroke="#d5dee9"/>
+    <use href="#question" x="56" y="106"/><use href="#solution" x="56" y="166"/><use href="#note" x="56" y="226"/>
+    <g font-size="18" fill="#486279"><text x="185" y="134">求极限</text><text x="185" y="194">半角公式</text><text x="185" y="254">相减消项</text></g>
+    <g fill="none" stroke="#718496" stroke-width="2.2">
+      <path d="M308 160H437" marker-end="url(#arrow)"/>
+      <path d="M374 160V82Q374 66 390 66H437" marker-end="url(#arrow)"/>
+      <path d="M374 160V238Q374 254 390 254H437" marker-end="url(#arrow)"/>
+    </g>
+    <circle cx="374" cy="160" r="5" fill="#718496"/>
+    <g fill="#fff" stroke="#d5dee9">
+      <rect x="450" y="25" width="560" height="82" rx="14"/>
+      <rect x="450" y="119" width="560" height="82" rx="14"/>
+      <rect x="450" y="213" width="560" height="82" rx="14"/>
+    </g>
+    <g font-weight="650"><text x="479" y="74">自测卷</text><text x="479" y="168">讲义</text><text x="479" y="262">复习笔记</text></g>
+    <use href="#question" x="598" y="45"/>
+    <use href="#question" x="598" y="139"/><use href="#solution" x="735" y="139"/>
+    <use href="#question" x="598" y="233"/><use href="#solution" x="735" y="233"/><use href="#note" x="872" y="233"/>
+  </g>
+</svg>

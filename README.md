@@ -4,9 +4,16 @@
 
 | 项目 | 关键问题 | 可直接查看的工作 |
 | --- | --- | --- |
+| [slanbook](./slanbook) | 同一道题收进两本题册，补上新解法时能只改一次吗？ | [在线体验](https://slanbook.shuliqianzhi.cn/) · [示例与共建](./slanbook) |
 | [数理千知](./shuliqianzhi) | 同一句公式出现两次，删掉其中一次，批注应该跟谁走？ | [文本定位算法](./shuliqianzhi/anchors.mjs) · [15 项测试](./shuliqianzhi/test/anchors.test.mjs) |
 | [短期电力负荷预测](./load) | 一天里最需要留出容量的时段，预测误差有多大？ | [滚动回测](./load/backtest.py) · [测试集结果](./load#回测结果) |
 | [烟草氮含量遥感估测](./remote-sensing) | 白纱遮住的叶片，应该当成低氮还是缺测？ | [16 波段质量控制](./remote-sensing/quality.py) · [边界测试](./remote-sensing/test_quality.py) |
+
+## slanbook　/　阅读与题库
+
+从 PDF 或课件中框选一道题，分别整理题干、解析和个人笔记。不同专题可以引用同一条记录。比如，给「极限专题」中的一道题补上半角公式解法，「考前自测」也能用上新解析，打印练习时仍然可以只保留题干。
+
+[打开 slanbook](https://slanbook.shuliqianzhi.cn/) · [查看例题](./slanbook#一道题的三种用法) · [参与共建](./slanbook#参与共建) · [zzlian1225@gmail.com](mailto:zzlian1225@gmail.com)
 
 ## 数理千知　/　阅读器与手写笔记
 
@@ -36,4 +43,4 @@ node --test
 
 ---
 
-代码运行环境为 Node.js 22+ 和 Python 3.10+。Python 依赖见 [requirements.txt](./requirements.txt)。仓库只包含公开工具、测试和汇总结果。
+代码运行环境为 Node.js 22+ 和 Python 3.10+。Python 依赖见 [requirements.txt](./requirements.txt)。仓库包含项目介绍、公开工具、测试和汇总结果。
