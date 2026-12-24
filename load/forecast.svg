@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 299" width="980" height="299" role="img" aria-labelledby="title desc">
+  <title id="title">提前 24 小时预测时的峰段误差</title>
+  <desc id="desc">298 个高负荷时点中，前日同刻基线的平均绝对误差为 4156.37，岭回归修正后为 5904.39。低估时点从 133 个增至 216 个。</desc>
+  <rect width="980" height="299" fill="#f4f8fc" rx="14"/>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" fill="#152f4b">
+    <text x="28" y="42" font-size="23" font-weight="bold">同一组峰段时点，提前 24 小时预测</text>
+    <text x="950" y="42" text-anchor="end" font-size="17" fill="#425875">31 天 · 实测负荷最高的 298 个时点</text>
+    <path d="M28 60H952M798 78V273" stroke="#cddde9"/>
+    <g font-size="17" fill="#425875">
+      <text x="28" y="94">预测方法</text>
+      <text x="211" y="94">峰段平均绝对误差（越小越好）</text>
+      <text x="876" y="94" text-anchor="middle">低估时点数</text>
+    </g>
+    <path d="M211 113V238M371 113V238M531 113V238M691 113V238" stroke="#d5e2ed" stroke-width="1.5"/>
+    <g font-size="19">
+      <text x="28" y="148">前日同刻基线</text>
+      <text x="28" y="217">岭回归残差修正</text>
+    </g>
+    <rect x="211" y="124" width="332.5096" height="34" rx="3" fill="#2469ab"/>
+    <rect x="211" y="193" width="472.3512" height="34" rx="3" fill="#ce6726"/>
+    <g font-size="20" font-weight="bold">
+      <text x="555.5" y="148" fill="#18558b">4,156.37</text>
+      <text x="695.35" y="217" fill="#a24913">5,904.39</text>
+      <text x="876" y="148" text-anchor="middle">133 / 298</text>
+      <text x="876" y="217" text-anchor="middle">216 / 298</text>
+    </g>
+    <g font-size="16" fill="#425875" text-anchor="middle">
+      <text x="211" y="265">0</text>
+      <text x="371" y="265">2,000</text>
+      <text x="531" y="265">4,000</text>
+      <text x="691" y="265">6,000</text>
+    </g>
+  </g>
+</svg>

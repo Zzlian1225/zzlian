@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="200" viewBox="0 0 1120 200" role="img" aria-labelledby="name desc">
+  <title id="name">连志正 · Zhizheng Lian</title>
+  <desc id="desc">AI 应用开发、全栈工程与产品设计。半径均为 r 的两个圆，圆心距 d 递增时，两交点合为一个切点，再消失。构造关系仍然保留。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2=".15">
+      <stop stop-color="#10273f"/><stop offset="1" stop-color="#12354d"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 22V0H22" stroke="#b8e7ff" stroke-opacity=".12" fill="none"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".3" stop-color="white"/></linearGradient>
+    <mask id="mask"><rect width="722" height="200" x="398" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1120" height="200" rx="15" fill="url(#paper)"/>
+  <rect width="1120" height="200" rx="15" fill="url(#grid)" mask="url(#mask)"/>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <path d="M38 39H69" stroke-width="4" stroke="#6fe1d1" />
+    <text x="84" y="45" fill="#a8d6e8" font-size="16" letter-spacing="3.2" font-weight="bold">ENGINEERING PORTFOLIO</text>
+    <text x="35" y="114" fill="#fff" font-weight="bold" font-size="52">连志正</text>
+    <text x="214" y="112" fill="#d4e8f9" font-weight="bold" font-size="32">Zhizheng Lian</text>
+    <text x="38" y="162" font-size="23" fill="#dbecf8">AI 应用开发　·　全栈工程　·　产品设计</text>
+  </g>
+  <g stroke-width="2.5" fill-opacity=".12">
+    <g stroke="#77b8ff" fill="#73aaff">
+      <circle cx="554" cy="87" r="45"/><circle cx="735" cy="87" r="45"/><circle cx="919" cy="87" r="45"/>
+    </g>
+    <g stroke="#64dccc" fill="#56ddbf">
+      <circle cx="608" cy="87" r="45"/><circle cx="825" cy="87" r="45"/><circle cx="1041" cy="87" r="45"/>
+    </g>
+  </g>
+  <path d="M554 87h54M735 87h90M919 87h122M581 51v72" stroke="#bad1db" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <g fill="#dbeef7">
+    <circle cx="554" cy="87" r="3"/><circle cx="608" cy="87" r="3"/>
+    <circle cx="735" cy="87" r="3"/><circle cx="825" cy="87" r="3"/>
+    <circle cx="919" cy="87" r="3"/><circle cx="1041" cy="87" r="3"/>
+  </g>
+  <g fill="#ffc47b" stroke="#103149" stroke-width="2">
+    <circle cx="581" cy="51" r="6"/><circle cx="581" cy="123" r="6"/><circle cx="780" cy="87" r="6"/>
+  </g>
+  <g fill="#edf7ff" font-size="20" font-family="Georgia, serif" font-style="italic" text-anchor="middle">
+    <text x="581" y="164">0 &lt; d &lt; 2r</text><text x="780" y="164">d = 2r</text><text x="980" y="164">d &gt; 2r</text>
+  </g>
+</svg>
